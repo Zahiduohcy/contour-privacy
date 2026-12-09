@@ -26,10 +26,10 @@ th { color:var(--muted); font-weight:600; }
 </head>
 <body><main>
 <h1>Privacy Policy — Contour: Face Scan &amp; Glow Up</h1>
-<p><strong>Last updated:</strong> 2026-12-07<br />
+<p><strong>Last updated:</strong> 2026-12-09<br />
 <strong>Contact:</strong> e11toolapps@gmail.com</p>
 <h2>Summary</h2>
-<p>Contour (package <code>com.looksmax.app</code>) analyses your face <strong>entirely on your phone</strong>. Your photos, face
+<p>Contour (package <code>e11apps.contour.faceapp</code>) analyses your face <strong>entirely on your phone</strong>. Your photos, face
 measurements, scores and plan are never sent to us or to anyone else, unless you
 choose to share or export them yourself. There is no account.</p>
 <p>The app is free and shows ads. To do that, and to count how many people open it,
@@ -68,17 +68,22 @@ receives anything from a scan.</p>
 </tr>
 <tr>
 <td><strong>Facial landmarks and measurements</strong></td>
-<td>478 face points per scan, kept twice (as found on your photo, and turned to face the camera for steadier scoring) along with the photo's width-to-height ratio, plus per-metric values, scores, the face shape, the face profile you chose, the skin readings and the capture conditions of each scan, so scans can be compared over time — including a check, on the phone, that two scans are of the same face before they're compared. After the one-time re-measure, each scan's previous scores are also kept as a backup; they are deleted with the scan. No face-recognition model is used and no separate template is stored: the same-face check compares 14 distances between the stored face points, on the phone, each time it runs. This is biometric-style data.</td>
+<td>478 face points per scan, kept twice (as found on your photo, and turned to face the camera for steadier scoring) along with the photo's width-to-height ratio, plus per-metric values, scores, the face shape, the face profile you chose, the skin readings and the capture conditions of each scan (lighting, sharpness, head pose, expression and, for a photo taken with this phone's camera, how far the camera was from your face and how wide its lens sees), so scans can be compared over time — including a check, on the phone, that two scans are of the same face before they're compared. After the one-time re-measure, each scan's previous scores are also kept as a backup; they are deleted with the scan. No face-recognition model is used and no separate template is stored: the same-face check compares 14 distances between the stored face points, on the phone, each time it runs. This is biometric-style data.</td>
 <td>App-private database on your phone. Never leaves the device.</td>
 </tr>
 <tr>
+<td><strong>After preview</strong> (optional; the "After" simulation of your face)</td>
+<td>Shows a simulated picture of how your face could look after 30 days of following your plan. It is always labelled "Simulation, not a prediction or guaranteed result". The face processing runs on your phone, and the simulated image is only shown on screen: it is never saved, never added to your history and never sent anywhere by the app. The only file it can create is the share card (see <em>Sharing and export</em>), and only after you confirm each time. Opening it for a scan needs one rewarded ad (below); if no ad can be shown, it opens free.</td>
+<td>Nothing from the preview is stored except which scans have it unlocked (see <em>Settings</em>).</td>
+</tr>
+<tr>
 <td><strong>Plan and habit history</strong></td>
-<td>Which daily tasks and guided exercises you completed, to show streaks and progress. Exercise sessions older than 30 days are deleted automatically.</td>
+<td>Which daily tasks and guided exercises you completed, to show streaks and progress, and your optional answer to "How did it feel?" after an exercise (Easy, Just right or Hard), so the plan can suggest a swap after two Hard answers in a row. Exercise sessions and these answers older than 30 days are deleted automatically.</td>
 <td>App-private database / preferences.</td>
 </tr>
 <tr>
 <td><strong>Settings</strong></td>
-<td>Your goal, the face profile you chose (for which measurements and styles apply), your age confirmation, your answers about your hair and skin, an occasion date if you set one, rest days and task swaps in your plan, display preferences, reminder time, the undertone from the colour quiz, Coach's tone, the day of Coach's last check-in and the tips it showed in the last 14 days, which in-app tips you have seen, and the app language you chose.</td>
+<td>Your goal, the face profile you chose (for which measurements and styles apply), your age confirmation, your answers about your hair and skin, an occasion date if you set one, rest days and task swaps in your plan, display preferences, reminder time, the undertone from the colour quiz, which scans have the After preview unlocked (scan numbers only, removed when that scan is deleted or photo retention is switched off), Coach's tone, the day of Coach's last check-in and the tips it showed in the last 14 days, which in-app tips you have seen, and the app language you chose.</td>
 <td>App-private preferences (on Android 13 and later the app language is also kept by Android as the app's language setting).</td>
 </tr>
 <tr>
@@ -98,17 +103,17 @@ receives anything from a scan.</p>
 </tr>
 <tr>
 <td><strong>Advertising ID and device information</strong> (AdMob)</td>
-<td>To show ads, limit how often they appear, and detect fraud. Ads are <strong>not personalised</strong>: every ad request asks Google for non-personalised ads. In the EEA, UK and some US states the app first asks for your consent through Google's consent form.</td>
+<td>To show ads, limit how often they appear, and detect fraud. Ads are <strong>not personalised</strong>: every ad request asks Google for non-personalised ads. In the EEA, UK and some US states the app first asks for your consent through Google's consent form. The After preview's rewarded video is one of these ads: it is non-personalised like every other ad, and can be switched off remotely with a Remote Config setting. Google never receives your photo, face points or the preview.</td>
 <td>Sent to Google. See Google's policy: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></td>
 </tr>
 <tr>
 <td><strong>Usage statistics</strong> (Firebase Analytics)</td>
-<td>Counts of app opens, sessions and a few fixed events (a scan finished, an exercise finished, a plan day completed, an ad shown, skipped or earned), plus approximate location from the IP address, device model and app version, linked to an app-instance ID and your Advertising ID. Used to see whether people come back and so Google Ads can measure ad campaigns; never used to personalise ads. <strong>Never</strong> a photo, score, measurement, face shape or goal.</td>
+<td>Counts of app opens, sessions and a few fixed events (a scan finished, an exercise finished, a plan day completed, an ad shown, skipped or earned), whether the After preview or the 3D view was shown, opened or shared, and Google's estimate of the revenue each ad earned (a small amount with a currency code, the ad type, where it was shown and how precise the estimate is), plus approximate location from the IP address, device model and app version, linked to an app-instance ID and your Advertising ID. Used to see whether people come back and so Google Ads can measure ad campaigns; never used to personalise ads. For the After preview this is only the step (card shown or tapped, preview opened, share tapped, confirmed or cancelled), where it was started from (your results, your plan or Coach) and how it was unlocked (rewarded ad, free because no ad was available, switched off, or already unlocked). For the 3D view this is only the step (opened, share tapped, share confirmed or cancelled), whether it was the single scan or then vs now, and, once a share is confirmed, whether it was a picture or clip. It is never a face, photo, face points, scan number, date, score or measurement (event <code>face_3d</code>). <strong>Never</strong> a photo, face points, score, measurement, face shape, goal or scan number.</td>
 <td>Sent to Google. On by default; switch it off in <strong>Profile → Privacy → Share usage stats</strong>, which also deletes statistics not yet sent. See <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td>
 </tr>
 <tr>
 <td><strong>Ad settings download</strong> (Firebase Remote Config)</td>
-<td>Once you are past setup and your first scan, the app downloads a few settings that control how often ads may appear, and listens for changes to them while it is open.</td>
+<td>Once you are past setup and your first scan, the app downloads a few settings that control how often ads may appear and whether the After preview's rewarded ad is offered, and listens for changes to them while it is open.</td>
 <td>Google receives an installation ID, device and app information. Nothing from a scan. See <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td>
 </tr>
 </tbody>
@@ -123,7 +128,8 @@ receives anything from a scan.</p>
 <li>The face-model library (Google MediaPipe) can report its own usage; that
   reporting is switched off in the published app.</li>
 <li>Android cloud backup and phone-to-phone transfer are disabled for this app,
-  so your data is not copied to a backup service or another phone.</li>
+  so your data is not copied to a backup service or another phone. This
+  includes the list of scans with the After preview unlocked.</li>
 </ul>
 <h2>Your choices</h2>
 <ul>
@@ -138,6 +144,30 @@ hands it to the app you pick. What happens next is governed by that app. The
 share screen tells you exactly what the file contains before you share it.
 The image card and the PDF include your photo unless you switch the photo off
 on the share screen.</p>
+<p>The <strong>After card</strong> (from the After preview) is an image of your front photo next
+to a simulated "after", with the label "Simulation, not a prediction or
+guaranteed result" and the Contour mark. The app shows you the card in a dialog
+and asks you to confirm before it saves or shares the card, every time, and
+sharing a card never asks for an ad. The simulated image is only drawn for that
+card, in memory; it is not saved anywhere else.</p>
+<p>The <strong>3D view picture and clip</strong>: from the 3D face view and from <em>Then vs now in 3D</em>
+you can share a picture (PNG) or a 4-second turning clip (MP4). The app shows a
+"Share this 3D view?" dialog first and writes the file only after you tap Share;
+cancelling writes nothing, and a clip that is cancelled or fails is deleted. The
+file is named <code>contour_3d_</code> plus a number and is written to the app's cache share
+folder (<code>cache/export</code>). It stays there until your next 3D share (which deletes
+the older 3D files), until you delete a scan, switch photo retention off, tap
+<em>Clear export cache</em> or use <em>Delete all my data</em>, and Android may also clear it.
+By default the file shows the shape of your face (an outline), not your photo. It
+shows your photo only if you choose that in the dialog, which then says "This file
+shows your face. Anyone you send it to can keep it." Every file carries the label
+"3D model from your scan" and the Contour mark; a then-vs-now file also carries
+both scan dates and "Both faces are your real scans, not a simulation." A
+measurement value is added only if you turn it on, and only when the app allows
+it (never for a change within normal scan-to-scan variation, or for two scans
+taken in unlike conditions). The app uploads nothing: the file goes only to the
+app you pick in Android's share sheet. The then-vs-now screen draws two scans
+already stored on your phone and stores nothing new.</p>
 <p>To hand a file to another app, the app first writes it to a temporary cache on
 your phone. That cache is emptied when you delete a scan, switch photo
 retention off, tap <em>Clear export cache</em> (Profile → Privacy → <em>Backup</em>)
@@ -152,9 +182,11 @@ gallery.</p>
 <li><strong>Scans</strong> (photos, face points, measurements and scores) stay on your phone
   until you delete them; nothing expires on its own. With photo retention off,
   the photos are deleted and only the measurements are kept.</li>
-<li><strong>Live camera frames</strong> and <strong>guest scans</strong> are never stored.</li>
+<li><strong>Live camera frames</strong>, <strong>guest scans</strong> and the <strong>After preview's simulated image</strong> are never stored.</li>
+<li><strong>A 3D picture or clip</strong> you shared stays in the app's cache share folder until your next 3D share, or until you delete a scan, switch photo retention off, clear the export cache or use <em>Delete all my data</em>; Android may clear it sooner.</li>
+<li><strong>Which scans have the After preview unlocked</strong> stays until you delete that scan, switch photo retention off (which clears every unlock) or use <em>Delete all my data</em>.</li>
 <li>Each time the app saves a new entry it trims the older ones: <strong>exercise
-  sessions</strong> to the last 30 days, <strong>Coach's tip history</strong> to the last 14 days,
+  sessions</strong> and <strong>"How did it feel?" answers</strong> to the last 30 days, <strong>Coach's tip history</strong> to the last 14 days,
   and the <strong>reliability log</strong> to the last 2,000 scan attempts.</li>
 <li><strong>Usage statistics</strong> sent to Google are kept by Google under its own retention
   settings (see the Firebase link above).</li>
@@ -162,12 +194,14 @@ gallery.</p>
 <h2>Deleting your data</h2>
 <ul>
 <li><strong>Profile → Your data → Delete all my data</strong> removes every scan, photo,
-  landmark set, previous-score backup, completed habit, setting and Coach
+  landmark set, previous-score backup, completed habit, setting (including the
+  After preview unlocks) and Coach
   history from the device (except the app language you chose, so the screen
   stays readable), plus the reliability log, usage statistics not yet sent and
   the ad frequency counters.</li>
-<li>Deleting a single scan removes its photos, landmarks and scores, and empties
-  the temporary export cache.</li>
+<li>Deleting a single scan removes its photos, landmarks and scores, its After
+  preview unlock, and empties the temporary export cache (where an After card,
+  or a 3D picture or clip, would be).</li>
 <li>Uninstalling the app removes everything it keeps in its own storage. Images
   you saved to your gallery stay until you delete them.</li>
 </ul>
